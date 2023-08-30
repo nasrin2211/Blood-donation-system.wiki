@@ -1,7 +1,6 @@
-# ### Software Design Specification
-
-for
-Blood Distribution System
+# Software Design Specification
+# for
+# Blood Distribution System
 Prepared by:
 Sudipta Singha(408)
 Nasrin Akter Shimu(2211)
